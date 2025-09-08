@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="KKU.css">
+    <title>PORTFOLIO KKU</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <p class="logo-one">PORTFOLIO</p>
+        </div>
+        <div class="menu">
+            <a href="index.html" class="home">HOME</a>
+            <a href="Activity.html" class="activity">ACTIVITY</a>
+            <a href="Project.html">PROJECT</a>
+        </div>
+    </header>
+    <div class="container">
+      
+        <div class="in-container">
+   
+            <div class="text-name">
+                <a href="https://www.kku.ac.th/" class="kku-logo"><img src="logokku.png" alt="" class="kku-logo"></a>
+                <h1>มหาวิทยาลัยขอนแก่น</h1>
+                <h2>คณะวิศวกรรมศาตร์</h2>
+            </div>
+            <div class="text-name">
+                <a href="https://www.kpsc.ac.th/web/" class="kku-logo"><img src="kp.png" alt="" class="kku-logo"></a>
+                <h1>โรงเรียนโกรกพระ</h1>
+                <h2>จังหวัดนครสวรรค์</h2>
+            </div>
+            <div class="popup" id="popup">
+                <img src="tick.png" alt="">
+                <h2>CONTACT</h2>
+                <p>IG : guiiiddee_</p>
+                <p>call : 063-3945236</p>
+                <p>Email : pongsakorn1991za@gmail.com</p>
+                <button type="submit" onclick="closePopup()">OK</button>
+            </div>
+            <div class="text-guide">
+                <img src="guidd.jpg" alt="" class="guide-logo">
+                <h3>นายพงศกร พุทธรัตน์</h3>
+                <button type="submit" class="buttona" onclick="openPopup()">CONTACT</button>
+            </div>
+        </div>
+    </div>
+<script>
+let popup = document.getElementById("popup")
+
+function openPopup(){
+    popup.classList.add("open-popup")
+}
+function closePopup(){
+    popup.classList.remove("open-popup")
+}
+</script>
+</body>
+</html>

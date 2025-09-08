@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO KKU</title>
+    <link rel="stylesheet" href="Project.css">
+</head>
+<body>
+     <header>
+        <div class="logo">
+            <p class="logo-one">PORTFOLIO</p>
+        </div>
+        <div class="menu">
+            <a href="index.html" class="home">HOME</a>
+            <a href="Activity.html" class="activity">ACTIVITY</a>
+            <a href="Project.html" class="Project">PROJECT</a>
+        </div>
+    </header>
+    <section class="projects">
+  <h2>ผลงานของฉัน</h2>
+  <div class="project-grid">
+    <!-- แถวที่ 1 -->
+    <div class="project-card" onclick="openModal('project1')">
+      <img src="math111.png" alt="โปรเจค 1">
+      <h3>คณิตคิดไว</h3>
+    </div>
+
+    <div class="project-card" onclick="openModal('project2')">
+      <img src="math333.png" alt="โปรเจค 2">
+      <h3>math m/s</h3>
+    </div>
+
+    <!-- แถวที่ 2 -->
+    <div class="project-card" onclick="openModal('project3')">
+      <img src="data.png" alt="โปรเจค 3">
+      <h3>บันทึกซื้อสินค้าเข้าบ้าน</h3>
+    </div>
+
+    <div class="project-card" onclick="openModal('project4')">
+      <img src="login.png" alt="โปรเจค 4">
+      <h3>Login Register กรอกข้อมูล</h3>
+    </div>
+  </div>
+</section>
+
+<!--  โปรเจค 1 -->
+<div id="project1" class="modal">
+  <span class="close" onclick="closeModal('project1')">&times;</span>
+  <div class="modal-content">
+    <h3>โปรเจค 1</h3>
+    <p>เป็นโจทย์คณิตศาสตร์ จำนวน 4 ตัว และคำตอบ สามารถระบุช่วงเลขที่ต้องการได้เช่น 1-100 100-1000 เลือกเวลาได้ เป็นการแข่งขันที่ใช้กันทั่วประเทศ เลยลองทดลองทำและบริจาคให้โรงเรียน</p>
+    <a href="https://pongsakorn1991.github.io/math/">ลิ้งเกม</a>
+    <div class="modal-images">
+      <img src="nid.png" alt="">
+      <img src="math111.png" alt="">
+    </div>
+  </div>
+</div>
+
+<!-- โปรเจค 2 -->
+<div id="project2" class="modal">
+  <span class="close" onclick="closeModal('project2')">&times;</span>
+  <div class="modal-content">
+    <h3>โปรเจค 2</h3>
+    <p>เป็นเกมคณิตศาสตร์ ที่ตัวเลขจะขึ้นทีละตัวเป็น + หรือ - ต้องคิดให้ไว สามารถเลือกจำนวนี่เลขจะขึ้นมาได้ เลือกวินาทีที่เลขจะหายไปได้ พอตัวเลขขึ้นครบตามที่กำหนดแล้วจะมีช้อยให้เลือกคำตอบที่ถูกต้องที่สุด ใช้ในการแข่งขัน และผมได้บริจาคให้โรงเรียน</p>
+    <a href="https://pongsakorn1991.github.io/math333/">ลิ้งเกม</a>
+    <div class="modal-images">
+      <img src="nid2.png" alt="">
+      <img src="math333.png" alt="">
+    </div>
+  </div>
+</div>
+
+<!--  โปรเจค 3 -->
+<div id="project3" class="modal">
+  <span class="close" onclick="closeModal('project3')">&times;</span>
+  <div class="modal-content">
+    <h3>โปรเจค 3</h3>
+    <p>โปรเจคนี้เป็นโปรเจคที่ผมดัดแปลงมาจากชีวิตจริง ที่เวลาซื้อของเข้าบ้าน แล้วจะลืมว่าต้องซื้ออะไรบ้าง ราคาเท่าไร ต่างจากเดือนที่แล้วอย่างไร เลยทดลองทำโปรเจคนี้ขึ้นมา สามารถเพิ่มสินค้า ราคา หมวดหมู่ วันที่ และแก้ไขได้หากราคาเปลี่ยน มีประวัติการซื้อ มียอดรวมให้ สามารถใช้ได้จริง</p>
+    <div class="modal-images">
+      <img src="nidd.png" alt="">
+      <img src="niddd.png" alt="">
+      <img src="data.png" alt="">
+    </div>
+  </div>
+</div>
+
+<!--  โปรเจค 4 -->
+<div id="project4" class="modal">
+  <span class="close" onclick="closeModal('project4')">&times;</span>
+  <div class="modal-content">
+    <h3>โปรเจค 4</h3>
+    <p>ผมได้ทดลองเขียนภาษา php โดยใช้ ai เข้าช่วย มีระบบ login register บันทึกข้อมูล ลบข้อมูล เพิ่ม และล็อคเอ้า</p>
+    <div class="modal-images">
+      <img src="Screenshot (15).png" alt="">
+      <img src="Screenshot (16).png" alt="">
+      <img src="Screenshot (17).png" alt="">
+    </div>
+  </div>
+</div>
+
+<script>
+function openModal(id) {
+  document.getElementById(id).style.display = 'flex';
+}
+
+function closeModal(id) {
+  document.getElementById(id).style.display = 'none';
+}
+</script>
+</body>
+</html>
